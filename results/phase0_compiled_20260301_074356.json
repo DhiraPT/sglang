@@ -1,0 +1,142 @@
+{
+  "run_id": "20260301_074356",
+  "compiled_at_utc": "2026-03-01T12:16:39.185463+00:00",
+  "source_files": {
+    "correctness": "/workspace/sglang/results/baseline_correctness.txt",
+    "speed_primary": "/workspace/sglang/results/baseline_speed.txt",
+    "speed_retry": "/workspace/sglang/results/baseline_speed_retry.txt",
+    "data_profile": "/workspace/sglang/results/baseline_data_profile.txt",
+    "model_config": "/workspace/sglang/results/baseline_model_config.txt",
+    "summary_json": "/workspace/sglang/outputs/20260301_074356/summary.json"
+  },
+  "retry_note": "Initial baseline_speed Smax failed/crashed (0s). baseline_speed_retry is used as canonical baseline.",
+  "accuracy": {
+    "ori_accuracy": 79.91,
+    "overall_accuracy": 99.89,
+    "eval_duration_s": 3408.785365819931,
+    "total_output_tokens": 798057,
+    "overall_tps_output": 234.12
+  },
+  "data_profile": {
+    "samples": 150,
+    "question_length": {
+      "min": 55,
+      "max": 98734,
+      "mean": 26109.0,
+      "median": 17036.0
+    },
+    "tasks": {
+      "mcq": 30,
+      "niah": 30,
+      "qa": 30,
+      "fwe": 30,
+      "cwe": 30
+    }
+  },
+  "lightning_layers": {
+    "num_layers": 32,
+    "lightning_layers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "non_lightning_layers": [
+      0,
+      9,
+      16,
+      17,
+      22,
+      29,
+      30,
+      31
+    ]
+  },
+  "speed": {
+    "S1": {
+      "Max request concurrency": 1,
+      "Benchmark duration (s)": 1514.25,
+      "Successful requests": 150,
+      "Request throughput (req/s)": 0.1,
+      "Input token throughput (tok/s)": 5707.85,
+      "Output token throughput (tok/s)": 0.2,
+      "Peak output token throughput (tok/s)": 6.0,
+      "Peak concurrent requests": 4,
+      "Total token throughput (tok/s)": 5708.05,
+      "Mean E2E Latency (ms)": 10094.14,
+      "Median E2E Latency (ms)": 9695.59,
+      "P90 E2E Latency (ms)": 22435.68,
+      "P99 E2E Latency (ms)": 22745.22,
+      "Mean TTFT (ms)": 10074.78,
+      "Median TTFT (ms)": 9676.25,
+      "P99 TTFT (ms)": 22724.87
+    },
+    "S8": {
+      "Max request concurrency": 8,
+      "Benchmark duration (s)": 1502.62,
+      "Successful requests": 150,
+      "Request throughput (req/s)": 0.1,
+      "Input token throughput (tok/s)": 5752.01,
+      "Output token throughput (tok/s)": 0.2,
+      "Peak output token throughput (tok/s)": 10.0,
+      "Peak concurrent requests": 16,
+      "Total token throughput (tok/s)": 5752.21,
+      "Mean E2E Latency (ms)": 79373.9,
+      "Median E2E Latency (ms)": 77261.77,
+      "P90 E2E Latency (ms)": 102212.0,
+      "P99 E2E Latency (ms)": 109821.91,
+      "Mean TTFT (ms)": 34062.81,
+      "Median TTFT (ms)": 23978.9,
+      "P99 TTFT (ms)": 100749.19
+    },
+    "Smax": {
+      "Max request concurrency": "not set",
+      "Benchmark duration (s)": 1133.26,
+      "Successful requests": 150,
+      "Request throughput (req/s)": 0.13,
+      "Input token throughput (tok/s)": 7626.77,
+      "Output token throughput (tok/s)": 0.26,
+      "Peak output token throughput (tok/s)": 33.0,
+      "Peak concurrent requests": 150,
+      "Total token throughput (tok/s)": 7627.04,
+      "Mean E2E Latency (ms)": 447125.04,
+      "Median E2E Latency (ms)": 258060.71,
+      "P90 E2E Latency (ms)": 1133103.65,
+      "P99 E2E Latency (ms)": 1133229.47,
+      "Mean TTFT (ms)": 351981.12,
+      "Median TTFT (ms)": 235678.03,
+      "P99 TTFT (ms)": 1113211.98
+    }
+  },
+  "phase0_score": 1396.464,
+  "vram": {
+    "baseline": {
+      "used_mib": 0,
+      "free_mib": 48402
+    },
+    "retry": {
+      "used_mib": 41679,
+      "free_mib": 6723
+    }
+  }
+}

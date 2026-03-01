@@ -1,0 +1,21 @@
+Auto-detected model name: /workspace/sglang/soar_assets/models/MiniCPM-SALA
+API Base: http://127.0.0.1:30000
+Model Name: /workspace/sglang/soar_assets/models/MiniCPM-SALA
+Model Path: /workspace/sglang/soar_assets/models/MiniCPM-SALA
+Data Path: /workspace/sglang/soar_assets/perf_public_set.jsonl
+Saving results to outputs/20260301_074356
+Testing with 150 samples.
+Initializing model client...
+Generating responses...
+  Sending 150 requests to SGLang API (concurrency=32)...
+
+Generation completed in 3408.79 seconds
+
+--- Evaluation Results ---
+
+Average Score: 79.91%
+Total Duration: 3408.79 s
+Total Tokens: In=8644166, Out=798057
+Average Tokens/Sample: In=57627.8, Out=5320.4
+Overall TPS (Output): 234.12 tokens/s
+Detailed results saved to outputs/20260301_074356/predictions.jsonl

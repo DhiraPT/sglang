@@ -1,0 +1,3 @@
+Samples  : 150
+Q length : min=55, max=98734, mean=26109, median=17036
+Tasks    : Counter({'mcq': 30, 'niah': 30, 'qa': 30, 'fwe': 30, 'cwe': 30})
